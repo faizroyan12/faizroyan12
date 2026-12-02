@@ -15,8 +15,8 @@
 <!-- Tech stack logos only -->
 <p align="left">
   <a href="https://skillicons.dev">
-    <!-- Menambahkan supabase dan bash (terminal). Dibuat 6 ikon per baris (total 12 ikon) -->
-    <img src="https://skillicons.dev/icons?i=html,css,js,ts,py,c,cpp,react,next,tailwind,supabase,bash&perline=6" alt="My Tech Stack" />
+    <!-- Menambahkan npm dan nodejs. Dibuat 7 ikon per baris (total 14 ikon) -->
+    <img src="https://skillicons.dev/icons?i=html,css,js,ts,py,c,cpp,react,next,tailwind,supabase,bash,npm,nodejs&perline=7" alt="My Tech Stack" />
   </a>
 </p>
 
