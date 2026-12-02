@@ -11,12 +11,11 @@
 - 🧠 Exploring and learning **Artificial Intelligence**, while regularly experimenting with AI assistants (**Claude, Gemini, ChatGPT**) and **Antigravity** to supercharge my workflow.
 - 💻 My go-to editor is **VSCode**.
 
-### 🛠️ Tech Stack
+<h3 align="center">🛠️ Tech Stack</h3>
 <!-- Tech stack logos only -->
-<p align="left">
+<p align="center">
   <a href="https://skillicons.dev">
-    <!-- Menambahkan npm dan nodejs. Dibuat 7 ikon per baris (total 14 ikon) -->
-    <img src="https://skillicons.dev/icons?i=html,css,js,ts,py,c,cpp,react,next,tailwind,supabase,bash,npm,nodejs&perline=7" alt="My Tech Stack" />
+    <img src="https://skillicons.dev/icons?i=html,css,js,ts,py,c,cpp,react,next,tailwind,supabase,bash&perline=6" alt="My Tech Stack" />
   </a>
 </p>
 
